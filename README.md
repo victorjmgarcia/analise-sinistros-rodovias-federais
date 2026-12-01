@@ -79,4 +79,4 @@ Python, PySpark, Spark SQL, Spark ML (regressão logística), pandas, Matplotlib
 
 ## Contato
 
-Victor José de Morais Garcia: [LinkedIn](#) | [E-mail](#)
+Victor José de Morais Garcia: [LinkedIn](https://www.linkedin.com/in/victorjmgarcia/) | [GitHub](https://github.com/victorjmgarcia)
