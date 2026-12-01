@@ -5,7 +5,7 @@ Análise dos sinistros de trânsito nas BRs do Ceará entre 2021 e 2025, com os 
 Projeto de parceria **EBAC e Semantix**, Curso de Análise de Dados.
 Autor: **Victor José de Morais Garcia**, Fortaleza (CE)
 
-**Dashboard:** [inserir o link do Looker Studio]
+**Dashboard:** https://lookerstudio.google.com/reporting/d75623d9-6f62-4007-9a6f-113031a07455 (PDF em docs/dashboard_looker.pdf)
 **Relatório final:** [`docs/relatorio_final.pdf`](docs/relatorio_final.pdf) (também em [Markdown](docs/relatorio_final.md))
 **Notebook:** [`notebooks/analise_exploratoria_sinistros_ce.ipynb`](notebooks/analise_exploratoria_sinistros_ce.ipynb)
 
