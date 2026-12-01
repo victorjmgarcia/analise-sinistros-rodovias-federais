@@ -194,7 +194,7 @@ Os dados mostram que o problema do Ceará é a **gravidade**, não o volume de s
 
 O dashboard no Looker Studio resume os achados em duas páginas: **Panorama** (indicadores, evolução, mapa de calor por dia e horário, ranking de trechos e mapa) e **Causas e vítimas** (tipos de sinistro, causas, condições da via, vítimas por tipo de veículo e fatores de risco).
 
-Link: [inserir o link do Looker Studio]
+Link: https://lookerstudio.google.com/reporting/d75623d9-6f62-4007-9a6f-113031a07455 (PDF em docs/dashboard_looker.pdf)
 
 # 8. Reprodutibilidade
 
