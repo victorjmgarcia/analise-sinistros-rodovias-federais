@@ -1,0 +1,10 @@
+fator,razao_de_chances,ic95_inf,ic95_sup,p_valor
+Atropelamento,8.9339,7.016,11.3759,0.0
+Colisão frontal,6.4976,5.2564,8.0319,0.0
+Pista simples,2.4592,2.001,3.0223,0.0
+Noite,1.5784,1.3347,1.8666,0.0
+Envolve moto,1.4936,1.2561,1.7759,0.0
+Área rural,1.3861,1.146,1.6766,0.0008
+Fim de semana,1.2811,1.0799,1.5199,0.0045
+Curva,1.1632,0.9094,1.4877,0.2286
+Chuva,0.9348,0.6671,1.3097,0.695
