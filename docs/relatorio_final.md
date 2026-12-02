@@ -124,13 +124,13 @@ A letalidade do Ceará é 1,4 vez a nacional e se afastou dela nos últimos dois
 
 O estado é o 8º com maior letalidade nas BRs, à frente de vizinhos como Piauí e Pernambuco.
 
-## 4.2 Quando: noites de fim de semana
+## 4.2 Noites de fim de semana
 
 ![](../img/fig3_mortos_dia_hora.png)
 
 A faixa das 18h às 21h de sábado e domingo concentra 96 mortes, mais do que qualquer outra janela. A letalidade noturna (17,1) é 2,2 vezes a diurna (7,7), e a do fim de semana (15,1) é 1,5 vez a dos dias úteis (10,1).
 
-## 4.3 Onde: dois perfis de trecho crítico
+## 4.3 Dois perfis de trecho crítico
 
 ![](../img/fig4_trechos_mais_letais.png)
 
@@ -141,13 +141,13 @@ Metade das mortes está em 30 trechos de 10 km. Eles se dividem em dois perfis:
 
 BR-116, BR-222 e BR-020 somam 85% das mortes, mas as BRs com poucos registros (230, 402, 226 e 403) têm letalidade entre 35 e 56.
 
-## 4.4 Como: colisão frontal e atropelamento
+## 4.4 Colisão frontal e atropelamento
 
 ![](../img/fig5_tipos_sinistro.png)
 
 Uma colisão frontal mata em média 47,8 pessoas a cada 100 ocorrências, oito vezes mais que uma colisão traseira. 87% delas acontecem em pista simples, onde a letalidade chega a 52,6. Entre as causas, transitar na contramão é a que mais mata (111 mortes, letalidade 41,0) e responde por 189 das 531 colisões frontais. Ultrapassagem indevida (31,3) e pedestre andando na pista (51,4) estão entre as causas mais letais.
 
-## 4.5 Quem: motociclistas e pedestres
+## 4.5 Motociclistas e pedestres
 
 ![](../img/fig6_vitimas_por_veiculo.png)
 
@@ -170,7 +170,7 @@ O modelo confirma os achados anteriores e acrescenta dois pontos. Primeiro, a ch
 
 # 5. Conclusões e recomendações
 
-Os dados mostram que o problema do Ceará é a **gravidade**, não o volume de sinistros, e que essa gravidade é concentrada e previsível: tem lugar (30 trechos), horário (noites de fim de semana), tipo (frontal e atropelamento) e vítima (motociclista e pedestre). Isso permite priorizar.
+Os dados mostram que o problema do Ceará está mais na gravidade do que na quantidade de sinistros. Essa gravidade é concentrada e previsível: tem lugar (30 trechos), horário (noites de fim de semana), tipo (frontal e atropelamento) e vítima (motociclista e pedestre). Isso permite priorizar.
 
 | # | Ação | Onde e quando | Evidência | Quem pode executar |
 | --- | --- | --- | --- | --- |
@@ -180,7 +180,7 @@ Os dados mostram que o problema do Ceará é a **gravidade**, não o volume de s
 | 4 | Campanhas e fiscalização voltadas a motociclistas (equipamento, habilitação, condução) | Todo o estado, com foco nos trechos urbanos | Motos: 48% dos mortos; risco 3,3 vezes o do automóvel | Detran-CE e PRF |
 | 5 | Painel de monitoramento mensal do índice de letalidade por trecho, integrado com dados de saúde | Contínuo | A letalidade subiu mesmo com menos sinistros; o TCU recomendou integrar os dados de sinistros do Pnatrans | Detran-CE, PRF e Secretaria da Saúde |
 
-**Impacto esperado:** como metade das mortes está em 15% dos trechos, uma ação bem focada atinge a maior parte do problema com uma fração do esforço. Se a letalidade do Ceará caísse ao nível médio do Brasil (8,4), cerca de 230 das 825 mortes do período teriam sido evitadas, mantido o mesmo número de sinistros.
+Como metade das mortes está em 15% dos trechos, uma ação bem focada atinge a maior parte do problema com uma fração do esforço. Se a letalidade do Ceará caísse ao nível médio do Brasil (8,4), cerca de 230 das 825 mortes do período teriam sido evitadas, mantido o mesmo número de sinistros.
 
 # 6. Limitações
 
