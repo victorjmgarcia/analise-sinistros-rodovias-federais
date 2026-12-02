@@ -16,10 +16,10 @@ Autor: **Victor José de Morais Garcia**, Fortaleza (CE)
 ![Letalidade Ceará x Brasil](img/fig1_letalidade_ce_brasil.png)
 
 - **O Ceará mata mais por sinistro.** São 11,6 mortos a cada 100 sinistros nas BRs, contra 8,4 no Brasil, o 8º pior índice entre as 27 UFs. A letalidade subiu de 10,1 em 2023 para 13,1 em 2025, mesmo com menos sinistros.
-- **Poucos trechos concentram as mortes.** 30 dos 194 trechos de 10 km (15,5%) somam metade das 825 mortes do período.
-- **Noite de fim de semana é o momento mais crítico.** Letalidade de 21,3, três vezes a do dia útil diurno.
-- **Colisão frontal e atropelamento:** 14% dos sinistros e 50% das mortes. 87% das colisões frontais ocorrem em pista simples, e a contramão é a principal causa.
-- **Motociclistas e pedestres:** motos são 32% dos veículos envolvidos e 48% dos mortos; pedestres, 18,5% dos mortos.
+- Poucos trechos concentram as mortes. 30 dos 194 trechos de 10 km (15,5%) somam metade das 825 mortes do período.
+- Noite de fim de semana é o momento mais crítico. Letalidade de 21,3, três vezes a do dia útil diurno.
+- Colisão frontal e atropelamento: 14% dos sinistros e 50% das mortes. 87% das colisões frontais ocorrem em pista simples, e a contramão é a principal causa.
+- Motociclistas e pedestres: motos são 32% dos veículos envolvidos e 48% dos mortos; pedestres, 18,5% dos mortos.
 
 ## Recomendações
 
