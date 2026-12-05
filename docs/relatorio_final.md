@@ -6,7 +6,7 @@ date: "Fortaleza, dezembro de 2026"
 lang: pt-BR
 ---
 
-**Projeto de parceria EBAC e Semantix.** Curso de Análise de Dados, EBAC.
+**Projeto em parceria com a Semantix.**
 
 # Resumo
 

@@ -2,7 +2,7 @@
 
 Análise dos sinistros de trânsito nas BRs do Ceará entre 2021 e 2025, com os dados abertos da Polícia Rodoviária Federal (PRF), PySpark, Spark SQL e Looker Studio.
 
-Projeto de parceria **EBAC e Semantix**, Curso de Análise de Dados.
+Projeto em parceria com a **Semantix**.
 Autor: **Victor José de Morais Garcia**, Fortaleza (CE)
 
 **Dashboard:** https://lookerstudio.google.com/reporting/d75623d9-6f62-4007-9a6f-113031a07455 (PDF em docs/dashboard_looker.pdf)
